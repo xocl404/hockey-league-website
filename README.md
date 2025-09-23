@@ -8,3 +8,4 @@
 - списка игроков
 - о лиге
 #### Макет главной страницы:
+[layout.jpeg](https://github.com/is-web-y27/m3311-sidyakin-front/layout.jpeg)
