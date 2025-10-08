@@ -56,7 +56,7 @@
     color: var(--color-white);
     border-radius: 14px; /* скругление углов */
     min-height: 140px; /* минимальная высота */
-    display: flex; /* flexbox для расположения */
+    display: flex;
     flex-direction: column; /* вертикальное расположение */
     text-align: center; /* выравнивание текста по центру */
     justify-content: center; /* выравнивание по центру */
@@ -198,4 +198,9 @@
 
 .about-list {
     list-style: none; /* убирает маркеры списка */
+}
+
+.links {
+    color: var(--color-white);
+    text-decoration: none;
 }
