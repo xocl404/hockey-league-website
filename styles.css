@@ -47,7 +47,7 @@
 .games-list {
     display: grid; /* для расположения карточек */
     list-style: none; /* убирает маркеры списка */
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); /* Автоподбор колонок */
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -105,9 +105,9 @@
 }
 
 .players-list {
-    display: grid; /* для расположения карточек */
+    display: grid;
     list-style: none; /* убирает маркеры списка */
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); /* Автоподбор колонок */
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     gap: 20px;
 }
 
