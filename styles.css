@@ -34,6 +34,7 @@
     list-style: none; /* убирает маркеры списка */
     gap: 28px; /* расстояние между пунктами */
     margin-bottom: 20px; /* отступ снизу */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
 .title {    
