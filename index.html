@@ -5,26 +5,26 @@
         <title>Любительская хоккейная лига</title>
         <meta name="description" content="Сайт любительской хоккейной лиги">
         <meta name="keywords" content="хоккей, лига, спорт, любительский хоккей">
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
     </head>
     <body class="body">
         <header class="header">
-            <img src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги" width="150" height="150">
+            <img class="header__logo" src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги">
             <h1 class="header__title">Любительская Хоккейная Лига</h1>
             <nav>
                 <ul class="header__menu">
-                    <li>Новости</li>
-                    <li>Таблица</li>
-                    <li>Команды</li>
-                    <li>Игроки</li>
-                    <li>Статистика</li>
-                    <li>О лиге</li>
+                    <li><a class="header__menu-link" href="#news">Новости</a></li>
+                    <li><a class="header__menu-link" href="#table">Таблица</a></li>
+                    <li><a class="header__menu-link" href="#teams">Команды</a></li>
+                    <li><a class="header__menu-link" href="#players">Игроки</a></li>
+                    <li><a class="header__menu-link" href="#stats">Статистика</a></li>
+                    <li><a class="header__menu-link" href="#about">О лиге</a></li>
                 </ul>
             </nav>
         </header>
         <main>
-            <section>
+            <section id="teams">
                 <h2 class="title">Ближайшие игры</h2>
                 <ol class="games-list">
                     <li class="game"><time datetime="2025-09-27T15:00">27.09.2025 15:00</time><br>"Волки" VS "Сибирь"</li>
@@ -34,14 +34,14 @@
                     <li class="game"><time datetime="2025-09-28T20:00">28.09.2025 20:00</time><br>"Ледяные глыбы" VS "Ураган"</li>
                 </ol>
             </section>
-            <section>
+            <section id="news">
                 <h2 class="title">Новости</h2>
                 <div class="news">
                     <article class="news__main">
-                        <img src="images/news.jpg" alt="Фото к главной новости" width="640" height="355">
+                        <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
                         <h3 class="news__main-title">Перенос матча</h3>
                         <p>Матч между командами "Ракета" и "Балтика" <strong>перенесён</strong>!<br>
-                        Новая дата проведения игры: <time datetime="2025-09-28T14:00"><em>28.09.2025 14:00</em></time>.
+                        Новая дата проведения игры: <time datetime="2025-09-28T14:00" class="news__main-time">28.09.2025 14:00</time>.
                         </p>
                     </article>
                     <ul>
@@ -83,11 +83,11 @@
                     </ul>
                 </div>
             </section>
-            <section>
+            <section id="players">
                 <h2 class="title">Лучшие игроки месяца</h2>
                 <ul class="players-list">
                     <li class="player">
-                        <img class="player-image" src="images/player.jpg" alt="Иван Петров" width="150" height="150">
+                        <img class="player-image" src="images/player.jpg" alt="Иван Петров">
                         <h3 class="player-title">Лучший нападающий<br><small>Иван Петров</small></h3>
                         <p>Команда: "Орлы"
                             <ul class="stats-list">
@@ -98,7 +98,7 @@
                             </ul>
                     </li>
                     <li class="player">
-                        <img class="player-image" src="images/player.jpg" alt="Всеволод Шишкин" width="150" height="150">
+                        <img class="player-image" src="images/player.jpg" alt="Всеволод Шишкин">
                         <h3 class="player-title">Лучший защитник<br><small>Всеволод Шишкин</small></h3>
                         <p>Команда: "Ураган"
                             <ul class="stats-list">
@@ -109,7 +109,7 @@
                             </ul>
                     </li>
                     <li class="player">
-                        <img class="player-image" src="images/player.jpg" alt="Демьян Давыдов" width="150" height="150">
+                        <img class="player-image" src="images/player.jpg" alt="Демьян Давыдов">
                         <h3 class="player-title">Лучший вратарь<br><small>Демьян Давыдов</small></h3>
                         <p>Команда: "Волки"
                             <ul class="stats-list">
@@ -122,9 +122,9 @@
                     </li>
                 </ul>
             </section>
-            <aside class="table-section">
+            <aside id="stats" class="table-section">
                 <h2 class="title">Таблица</h2>
-                <table class="table">
+                <table id="table" class="table">
                     <tr class="table__header">
                         <td class="table__cell--header">Место</td>
                         <td class="table__cell--header">Команда</td>
@@ -183,7 +183,7 @@
                 </table>
             </aside>
         </main>
-        <footer>
+        <footer id="about">
             <h2 class="title">О нас</h2>
             <div class="footer">
                 <h3 class="footer__title">Партнёры</h3>
