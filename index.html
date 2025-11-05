@@ -2,6 +2,7 @@
 <html lang="ru">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Любительская хоккейная лига</title>
         <meta name="description" content="Сайт любительской хоккейной лиги">
         <meta name="keywords" content="хоккей, лига, спорт, любительский хоккей">
@@ -10,21 +11,23 @@
     </head>
     <body class="body">
         <header class="header">
-            <img class="header__logo" src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги">
-            <h1 class="header__title">Любительская Хоккейная Лига</h1>
-            <nav>
-                <ul class="header__menu">
-                    <li><a class="header__menu-link" href="#news">Новости</a></li>
-                    <li><a class="header__menu-link" href="#table">Таблица</a></li>
-                    <li><a class="header__menu-link" href="#teams">Команды</a></li>
-                    <li><a class="header__menu-link" href="#players">Игроки</a></li>
-                    <li><a class="header__menu-link" href="#stats">Статистика</a></li>
-                    <li><a class="header__menu-link" href="#about">О лиге</a></li>
-                </ul>
-            </nav>
+            <div class="header__top">
+                <img class="header__logo" src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги">
+                <h1 class="header__title">Любительская Хоккейная Лига</h1>
+            </div>
         </header>
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li><a class="header__menu-link" href="#news">Новости</a></li>
+                <li><a class="header__menu-link" href="#table">Таблица</a></li>
+                <li><a class="header__menu-link" href="#teams">Команды</a></li>
+                <li><a class="header__menu-link" href="#players">Игроки</a></li>
+                <li><a class="header__menu-link" href="#stats">Статистика</a></li>
+                <li><a class="header__menu-link" href="#about">О лиге</a></li>
+            </ul>
+        </nav>
         <main>
-            <section id="teams">
+            <section id="teams" class="games-section">
                 <h2 class="title">Ближайшие игры</h2>
                 <ol class="games-list">
                     <li class="game"><time datetime="2025-09-27T15:00">27.09.2025 15:00</time><br>"Волки" VS "Сибирь"</li>
@@ -34,55 +37,122 @@
                     <li class="game"><time datetime="2025-09-28T20:00">28.09.2025 20:00</time><br>"Ледяные глыбы" VS "Ураган"</li>
                 </ol>
             </section>
-            <section id="news">
-                <h2 class="title">Новости</h2>
-                <div class="news">
-                    <article class="news__main">
-                        <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
-                        <h3 class="news__main-title">Перенос матча</h3>
-                        <p>Матч между командами "Ракета" и "Балтика" <strong>перенесён</strong>!<br>
-                        Новая дата проведения игры: <time datetime="2025-09-28T14:00" class="news__main-time">28.09.2025 14:00</time>.
-                        </p>
-                    </article>
-                    <ul>
-                        <li class="news__small">
-                            <article>
-                                <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-21">21 сентября</time></h3>
-                                <p>"Волки" 3:0 "Ледяные глыбы"<br>
-                                "Орлы" 2:1 "Газпром"<br>
-                                "Торпедо" 1:4 "Балтика"
-                                </p>
-                            </article>
-                        </li>
-                        <li class="news__small">
-                            <article>
-                                <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-20">20 сентября</time></h3>
-                                <p>"Авангард" 5:2 "Сибирь"<br>
-                                "Ураган" 3:4 "Ракета"
-                                </p>
-                            </article>
-                        </li>
-                        <li class="news__small">
-                            <article>
-                                <h3 class="news__small-title">Сергей Иванов дал первый комментарий после назначения</h3>
-                                <p>
-                                    <blockquote>
-                                        "Я рад вернуться в хоккей и работать с такой талантливой командой. Уверен, что вместе мы добьёмся больших успехов."<br>
-                                        <cite>— Сергей Иванов, главный тренер "Волков"</cite>
-                                    </blockquote>
-                            </article>
-                        </li>
-                        <li class="news__small">
-                            <article>
-                                <h3 class="news__small-title">"Волки" наняли нового тренера</h3>
-                                <p>Сергей Иванов стал главным тренером команды "Волки".<br>
-                                Иванов имеет большой опыт работы и руководство надеется, что он приведёт команду к успеху в этом сезоне.
-                                </p>
-                            </article>
-                        </li>
-                    </ul>
-                </div>
-            </section>
+            <div class="news-grid">
+                <section id="news">
+                    <h2 class="title">Новости</h2>
+                    <div class="news">
+                        <article class="news__main">
+                            <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
+                            <h3 class="news__main-title">Перенос матча</h3>
+                            <p>Матч между командами "Ракета" и "Балтика" <strong>перенесён</strong>!<br>
+                            Новая дата проведения игры: <time datetime="2025-09-28T14:00" class="news__main-time">28.09.2025 14:00</time>.
+                            </p>
+                        </article>
+                        <ul>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-21">21 сентября</time></h3>
+                                    <p>"Волки" 3:0 "Ледяные глыбы"<br>
+                                    "Орлы" 2:1 "Газпром"<br>
+                                    "Торпедо" 1:4 "Балтика"
+                                    </p>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-20">20 сентября</time></h3>
+                                    <p>"Авангард" 5:2 "Сибирь"<br>
+                                    "Ураган" 3:4 "Ракета"
+                                    </p>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Сергей Иванов дал первый комментарий после назначения</h3>
+                                    <p>
+                                        <blockquote>
+                                            "Я рад вернуться в хоккей и работать с такой талантливой командой. Уверен, что вместе мы добьёмся больших успехов."<br>
+                                            <cite>— Сергей Иванов, главный тренер "Волков"</cite>
+                                        </blockquote>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">"Волки" наняли нового тренера</h3>
+                                    <p>Сергей Иванов стал главным тренером команды "Волки".<br>
+                                    Иванов имеет большой опыт работы и руководство надеется, что он приведёт команду к успеху в этом сезоне.
+                                    </p>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <aside id="stats" class="table-section">
+                    <span id="table" class="anchor-target"></span>
+                    <h2 class="title">Таблица</h2>
+                    <table class="table">
+                        <thead>
+                            <tr class="table__header">
+                                <th scope="col" class="table__cell--header">Место</th>
+                                <th scope="col" class="table__cell--header">Команда</th>
+                                <th scope="col" class="table__cell--header">Очки</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="table__row">
+                                <td class="table__cell">1</td>
+                                <td class="table__cell">Орлы</td>
+                                <td class="table__cell">30</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">2</td>
+                                <td class="table__cell">Ураган</td>
+                                <td class="table__cell">28</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">3</td>
+                                <td class="table__cell">Ракета</td>
+                                <td class="table__cell">25</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">4</td>
+                                <td class="table__cell">Балтика</td>
+                                <td class="table__cell">22</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">5</td>
+                                <td class="table__cell">Авангард</td>
+                                <td class="table__cell">20</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">6</td>
+                                <td class="table__cell">Газпром</td>
+                                <td class="table__cell">18</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">7</td>
+                                <td class="table__cell">Сибирь</td>
+                                <td class="table__cell">15</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">8</td>
+                                <td class="table__cell">Волки</td>
+                                <td class="table__cell">12</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">9</td>
+                                <td class="table__cell">Торпедо</td>
+                                <td class="table__cell">10</td>
+                            </tr>
+                            <tr class="table__row">
+                                <td class="table__cell">10</td>
+                                <td class="table__cell">Ледяные глыбы</td>
+                                <td class="table__cell">8</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </aside>
+            </div>
             <section id="players">
                 <h2 class="title">Лучшие игроки месяца</h2>
                 <ul class="players-list">
@@ -122,66 +192,6 @@
                     </li>
                 </ul>
             </section>
-            <aside id="stats" class="table-section">
-                <h2 class="title">Таблица</h2>
-                <table id="table" class="table">
-                    <tr class="table__header">
-                        <td class="table__cell--header">Место</td>
-                        <td class="table__cell--header">Команда</td>
-                        <td class="table__cell--header">Очки</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">1</td>
-                        <td class="table__cell">Орлы</td>
-                        <td class="table__cell">30</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">2</td>
-                        <td class="table__cell">Ураган</td>
-                        <td class="table__cell">28</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">3</td>
-                        <td class="table__cell">Ракета</td>
-                        <td class="table__cell">25</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">4</td>
-                        <td class="table__cell">Балтика</td>
-                        <td class="table__cell">22</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">5</td>
-                        <td class="table__cell">Авангард</td>
-                        <td class="table__cell">20</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">6</td>
-                        <td class="table__cell">Газпром</td>
-                        <td class="table__cell">18</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">7</td>
-                        <td class="table__cell">Сибирь</td>
-                        <td class="table__cell">15</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">8</td>
-                        <td class="table__cell">Волки</td>
-                        <td class="table__cell">12</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">9</td>
-                        <td class="table__cell">Торпедо</td>
-                        <td class="table__cell">10</td>
-                    </tr>
-                    <tr class="table__row">
-                        <td class="table__cell">10</td>
-                        <td class="table__cell">Ледяные глыбы</td>
-                        <td class="table__cell">8</td>
-                    </tr>
-                </table>
-            </aside>
         </main>
         <footer id="about">
             <h2 class="title">О нас</h2>
