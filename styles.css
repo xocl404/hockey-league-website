@@ -77,11 +77,19 @@ html {
     padding: 8px 12px;
     border-radius: 8px;
     display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
 }
 
 .header__menu-link:hover,
 .header__menu-link:focus {
     background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.header__menu-link--active {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: var(--color-white);
+    font-weight: 700;
 }
 
 .title {    
@@ -278,6 +286,11 @@ main {
     height: 100%;
 }
 
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
 .table thead,
 .table tbody,
 .table__header,
@@ -348,6 +361,13 @@ main {
 .links:hover,
 .links:focus {
     text-decoration: underline;
+}
+
+.footer__load-time {
+    margin: 0;
+    padding: 10px 0 0;
+    font-size: 0.95rem;
+    color: var(--color-text);
 }
 
 @media (min-width: 1600px) {

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Игроки — Любительская хоккейная лига</title>
+        <meta name="description" content="Лучшие игроки любительской хоккейной лиги">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <script src="js/main.js" defer></script>
+    </head>
+    <body class="body">
+        <header class="header">
+            <div class="header__top">
+                <img class="header__logo" src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги">
+                <h1 class="header__title">Любительская Хоккейная Лига</h1>
+            </div>
+        </header>
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li><a class="header__menu-link" href="news.html">Новости</a></li>
+                <li><a class="header__menu-link" href="table.html">Таблица</a></li>
+                <li><a class="header__menu-link" href="teams.html">Команды</a></li>
+                <li><a class="header__menu-link" href="players.html">Игроки</a></li>
+                <li><a class="header__menu-link" href="stats.html">Статистика</a></li>
+                <li><a class="header__menu-link" href="about.html">О лиге</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section id="players">
+                <h2 class="title">Лучшие игроки месяца</h2>
+                <ul class="players-list">
+                    <li class="player">
+                        <img class="player-image" src="images/player.jpg" alt="Иван Петров">
+                        <h3 class="player-title">Лучший нападающий<br><small>Иван Петров</small></h3>
+                        <p>Команда: "Орлы"
+                            <ul class="stats-list">
+                                <li>Игры: 5</li>
+                                <li>Голы: 8</li>
+                                <li>Передачи: 5</li>
+                                <li>Очки: 13</li>
+                            </ul>
+                    </li>
+                    <li class="player">
+                        <img class="player-image" src="images/player.jpg" alt="Всеволод Шишкин">
+                        <h3 class="player-title">Лучший защитник<br><small>Всеволод Шишкин</small></h3>
+                        <p>Команда: "Ураган"
+                            <ul class="stats-list">
+                                <li>Игры: 4</li>
+                                <li>Голы: 2</li>
+                                <li>Передачи: 3</li>
+                                <li>Очки: 5</li>
+                            </ul>
+                    </li>
+                    <li class="player">
+                        <img class="player-image" src="images/player.jpg" alt="Демьян Давыдов">
+                        <h3 class="player-title">Лучший вратарь<br><small>Демьян Давыдов</small></h3>
+                        <p>Команда: "Волки"
+                            <ul class="stats-list">
+                                <li>Игры: 4</li>
+                                <li>Пропущенные голы: 6</li>
+                                <li>КН: 1.5</li>
+                                <li>%ОБ: 93%</li>
+                                <li>Cухие матчи: 1</li>
+                            </ul>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <footer></footer>
+    </body>
+</html>

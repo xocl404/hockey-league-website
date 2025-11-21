@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Новости — Любительская хоккейная лига</title>
+        <meta name="description" content="Новости любительской хоккейной лиги">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <script src="js/main.js" defer></script>
+    </head>
+    <body class="body">
+        <header class="header">
+            <div class="header__top">
+                <img class="header__logo" src="images/logo.jpg" alt="Логотип Любительской Хоккейной Лиги">
+                <h1 class="header__title">Любительская Хоккейная Лига</h1>
+            </div>
+        </header>
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li><a class="header__menu-link" href="news.html">Новости</a></li>
+                <li><a class="header__menu-link" href="table.html">Таблица</a></li>
+                <li><a class="header__menu-link" href="teams.html">Команды</a></li>
+                <li><a class="header__menu-link" href="players.html">Игроки</a></li>
+                <li><a class="header__menu-link" href="stats.html">Статистика</a></li>
+                <li><a class="header__menu-link" href="about.html">О лиге</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="news-grid">
+                <section id="news">
+                    <h2 class="title">Новости</h2>
+                    <div class="news">
+                        <article class="news__main">
+                            <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
+                            <h3 class="news__main-title">Перенос матча</h3>
+                            <p>Матч между командами "Ракета" и "Балтика" <strong>перенесён</strong>!<br>
+                            Новая дата проведения игры: <time datetime="2025-09-28T14:00" class="news__main-time">28.09.2025 14:00</time>.
+                            </p>
+                        </article>
+                        <ul>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-21">21 сентября</time></h3>
+                                    <p>"Волки" 3:0 "Ледяные глыбы"<br>
+                                    "Орлы" 2:1 "Газпром"<br>
+                                    "Торпедо" 1:4 "Балтика"
+                                    </p>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Результаты матчей <time datetime="2025-09-20">20 сентября</time></h3>
+                                    <p>"Авангард" 5:2 "Сибирь"<br>
+                                    "Ураган" 3:4 "Ракета"
+                                    </p>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">Сергей Иванов дал первый комментарий после назначения</h3>
+                                    <p>
+                                        <blockquote>
+                                            "Я рад вернуться в хоккей и работать с такой талантливой командой. Уверен, что вместе мы добьёмся больших успехов."<br>
+                                            <cite>— Сергей Иванов, главный тренер "Волков"</cite>
+                                        </blockquote>
+                                </article>
+                            </li>
+                            <li class="news__small">
+                                <article>
+                                    <h3 class="news__small-title">"Волки" наняли нового тренера</h3>
+                                    <p>Сергей Иванов стал главным тренером команды "Волки".<br>
+                                    Иванов имеет большой опыт работы и руководство надеется, что он приведёт команду к успеху в этом сезоне.
+                                    </p>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer></footer>
+    </body>
+</html>
