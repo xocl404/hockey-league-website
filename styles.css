@@ -370,6 +370,117 @@ main {
     color: var(--color-text);
 }
 
+.feedback {
+    display: grid;
+    gap: 20px;
+    padding: 0 20px 40px;
+}
+
+.feedback__form {
+    display: grid;
+    gap: 12px;
+    max-width: 600px;
+}
+
+.feedback__label {
+    display: grid;
+    gap: 6px;
+    font-weight: 700;
+    color: var(--color-blue);
+}
+
+.feedback__label--inline {
+    font-weight: 600;
+}
+
+.feedback__input,
+.feedback__textarea,
+.feedback__edit-name,
+.feedback__edit-text {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--color-blue);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    color: var(--color-text);
+}
+
+.feedback__textarea,
+.feedback__edit-text {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.feedback__submit,
+.feedback__action {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.feedback__submit:hover,
+.feedback__action:hover,
+.feedback__submit:focus,
+.feedback__action:focus {
+    background-color: rgba(0, 46, 95, 0.85);
+    transform: translateY(-1px);
+}
+
+.feedback__error {
+    margin: 0;
+    color: #b30000;
+    min-height: 1rem;
+}
+
+.feedback__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+    max-width: 800px;
+}
+
+.feedback__item {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+    border-radius: 12px;
+    padding: 14px;
+    display: grid;
+    gap: 10px;
+}
+
+.feedback__item-name {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.feedback__item-text {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.feedback__actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.feedback__action--delete {
+    background-color: #b30000;
+}
+
+.feedback__action--delete:hover,
+.feedback__action--delete:focus {
+    background-color: #8d0000;
+}
+
 @media (min-width: 1600px) {
     .header__title {
         font-size: 3.5rem;

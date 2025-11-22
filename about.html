@@ -43,6 +43,46 @@
                     </ul>
                 </div>
             </section>
+            <section id="feedback" class="feedback">
+                <h2 class="title">Обратная связь</h2>
+                <form class="feedback__form">
+                    <label class="feedback__label">
+                        Имя
+                        <input class="feedback__input" type="text" name="name" required minlength="2" maxlength="50" autocomplete="name" placeholder="Ваше имя">
+                    </label>
+                    <label class="feedback__label">
+                        Комментарий
+                        <textarea class="feedback__textarea" name="comment" required minlength="5" maxlength="300" placeholder="Оставьте сообщение"></textarea>
+                    </label>
+                    <button class="feedback__submit" type="submit">Добавить</button>
+                    <p class="feedback__error" aria-live="polite"></p>
+                </form>
+                <ul class="feedback__list"></ul>
+                <template id="feedback-template">
+                    <li class="feedback__item">
+                        <div class="feedback__item-view">
+                            <h3 class="feedback__item-name"></h3>
+                            <p class="feedback__item-text"></p>
+                        </div>
+                        <div class="feedback__item-edit" hidden>
+                            <label class="feedback__label feedback__label--inline">
+                                Имя
+                                <input class="feedback__edit-name" type="text" required minlength="2" maxlength="50">
+                            </label>
+                            <label class="feedback__label feedback__label--inline">
+                                Комментарий
+                                <textarea class="feedback__edit-text" required minlength="5" maxlength="300"></textarea>
+                            </label>
+                        </div>
+                        <div class="feedback__actions">
+                            <button type="button" class="feedback__action feedback__action--edit">Изменить</button>
+                            <button type="button" class="feedback__action feedback__action--save" hidden>Сохранить</button>
+                            <button type="button" class="feedback__action feedback__action--cancel" hidden>Отмена</button>
+                            <button type="button" class="feedback__action feedback__action--delete">Удалить</button>
+                        </div>
+                    </li>
+                </template>
+            </section>
         </main>
         <footer></footer>
     </body>
