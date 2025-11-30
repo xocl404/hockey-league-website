@@ -8,6 +8,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
         <script src="js/main.js" defer></script>
+        <script src="js/news-fetch.js" defer></script>
     </head>
     <body class="body">
         <header class="header">
@@ -28,11 +29,11 @@
         </nav>
         <main>
             <div class="news-grid">
-                <section id="news">
-                    <h2 class="title">Новости</h2>
-                    <div class="news">
-                        <article class="news__main">
-                            <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
+            <section id="news">
+                <h2 class="title">Новости</h2>
+                <div class="news">
+                    <article class="news__main">
+                        <img class="news__main-image" src="images/news.jpg" alt="Фото к главной новости">
                             <h3 class="news__main-title">Перенос матча</h3>
                             <p>Матч между командами "Ракета" и "Балтика" <strong>перенесён</strong>!<br>
                             Новая дата проведения игры: <time datetime="2025-09-28T14:00" class="news__main-time">28.09.2025 14:00</time>.
@@ -78,6 +79,21 @@
                     </div>
                 </section>
             </div>
+            <section class="live-news">
+                <div class="live-news__controls">
+                    <button type="button" class="live-news__reload">Обновить</button>
+                    <span class="live-news__info" aria-live="polite"></span>
+                </div>
+                <div class="live-news__loader" aria-live="polite" aria-label="Загрузка" hidden></div>
+                <p class="live-news__error" aria-live="polite"></p>
+                <ul class="live-news__list"></ul>
+                <template id="live-news-item">
+                    <li class="live-news__item">
+                        <h3 class="live-news__item-title"></h3>
+                        <p class="live-news__item-body"></p>
+                    </li>
+                </template>
+            </section>
         </main>
         <footer></footer>
     </body>
