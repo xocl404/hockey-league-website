@@ -318,6 +318,10 @@ main {
     border-bottom: none;
 }
 
+.table__row:nth-child(3n) .table__cell{
+    padding: 24px 16px;
+}
+
 .table__cell--header {
     font-weight: bold;
     text-transform: uppercase;

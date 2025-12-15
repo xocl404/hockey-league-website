@@ -7,8 +7,8 @@
         <meta name="description" content="Новости любительской хоккейной лиги">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
-        <script src="js/main.js" defer></script>
-        <script src="js/news-fetch.js" defer></script>
+        <script type="module" src="js/vue-common.js"></script>
+        <script type="module" src="js/vue-app.js"></script>
     </head>
     <body class="body">
         <header class="header">
@@ -17,16 +17,7 @@
                 <h1 class="header__title">Любительская Хоккейная Лига</h1>
             </div>
         </header>
-        <nav class="header__nav">
-            <ul class="header__menu">
-                <li><a class="header__menu-link" href="news.html">Новости</a></li>
-                <li><a class="header__menu-link" href="table.html">Таблица</a></li>
-                <li><a class="header__menu-link" href="teams.html">Команды</a></li>
-                <li><a class="header__menu-link" href="players.html">Игроки</a></li>
-                <li><a class="header__menu-link" href="stats.html">Статистика</a></li>
-                <li><a class="header__menu-link" href="about.html">О лиге</a></li>
-            </ul>
-        </nav>
+        <nav class="header__nav" id="nav-app"></nav>
         <main>
             <div class="news-grid">
             <section id="news">
@@ -79,22 +70,23 @@
                     </div>
                 </section>
             </div>
-            <section class="live-news">
+            <section class="live-news" v-scope id="live-news-app">
                 <div class="live-news__controls">
-                    <button type="button" class="live-news__reload">Обновить</button>
-                    <span class="live-news__info" aria-live="polite"></span>
+                    <button type="button" class="live-news__reload" @click="loadPosts" :disabled="loading">Обновить</button>
+                    <span class="live-news__info" aria-live="polite">{{ info }}</span>
                 </div>
-                <div class="live-news__loader" aria-live="polite" aria-label="Загрузка" hidden></div>
-                <p class="live-news__error" aria-live="polite"></p>
-                <ul class="live-news__list"></ul>
-                <template id="live-news-item">
-                    <li class="live-news__item">
-                        <h3 class="live-news__item-title"></h3>
-                        <p class="live-news__item-body"></p>
+                <div class="live-news__loader" aria-live="polite" aria-label="Загрузка" v-if="loading"></div>
+                <p class="live-news__error" aria-live="polite">{{ error }}</p>
+                <ul class="live-news__list">
+                    <li class="live-news__item" v-for="post in posts" :key="post.id">
+                        <h3 class="live-news__item-title">{{ post.title }}</h3>
+                        <p class="live-news__item-body">{{ post.body }}</p>
                     </li>
-                </template>
+                </ul>
             </section>
         </main>
-        <footer></footer>
+        <footer>
+            <div id="load-time-app"></div>
+        </footer>
     </body>
 </html>

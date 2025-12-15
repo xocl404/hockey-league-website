@@ -7,7 +7,8 @@
         <meta name="description" content="О лиге и контакты">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
-        <script src="js/main.js" defer></script>
+        <script type="module" src="js/vue-common.js"></script>
+        <script type="module" src="js/vue-app.js"></script>
     </head>
     <body class="body">
         <header class="header">
@@ -16,16 +17,7 @@
                 <h1 class="header__title">Любительская Хоккейная Лига</h1>
             </div>
         </header>
-        <nav class="header__nav">
-            <ul class="header__menu">
-                <li><a class="header__menu-link" href="news.html">Новости</a></li>
-                <li><a class="header__menu-link" href="table.html">Таблица</a></li>
-                <li><a class="header__menu-link" href="teams.html">Команды</a></li>
-                <li><a class="header__menu-link" href="players.html">Игроки</a></li>
-                <li><a class="header__menu-link" href="stats.html">Статистика</a></li>
-                <li><a class="header__menu-link" href="about.html">О лиге</a></li>
-            </ul>
-        </nav>
+        <nav class="header__nav" id="nav-app"></nav>
         <main>
             <section id="about">
                 <h2 class="title">О нас</h2>
@@ -43,47 +35,48 @@
                     </ul>
                 </div>
             </section>
-            <section id="feedback" class="feedback">
+            <section id="feedback" class="feedback" v-scope>
                 <h2 class="title">Обратная связь</h2>
-                <form class="feedback__form">
+                <form class="feedback__form" @submit.prevent="addItem">
                     <label class="feedback__label">
                         Имя
-                        <input class="feedback__input" type="text" name="name" required minlength="2" maxlength="50" autocomplete="name" placeholder="Ваше имя">
+                        <input class="feedback__input" type="text" name="name" required minlength="2" maxlength="50" autocomplete="name" placeholder="Ваше имя" v-model.trim="name">
                     </label>
                     <label class="feedback__label">
                         Комментарий
-                        <textarea class="feedback__textarea" name="comment" required minlength="5" maxlength="300" placeholder="Оставьте сообщение"></textarea>
+                        <textarea class="feedback__textarea" name="comment" required minlength="5" maxlength="300" placeholder="Оставьте сообщение" v-model.trim="comment"></textarea>
                     </label>
                     <button class="feedback__submit" type="submit">Добавить</button>
-                    <p class="feedback__error" aria-live="polite"></p>
+                    <p class="feedback__error" aria-live="polite">{{ error }}</p>
                 </form>
-                <ul class="feedback__list"></ul>
-                <template id="feedback-template">
-                    <li class="feedback__item">
-                        <div class="feedback__item-view">
-                            <h3 class="feedback__item-name"></h3>
-                            <p class="feedback__item-text"></p>
+                <ul class="feedback__list">
+                    <li class="feedback__item" v-for="item in items" :key="item.id">
+                        <div class="feedback__item-view" v-if="editId !== item.id">
+                            <h3 class="feedback__item-name">{{ item.name }}</h3>
+                            <p class="feedback__item-text">{{ item.comment }}</p>
                         </div>
-                        <div class="feedback__item-edit" hidden>
+                        <div class="feedback__item-edit" v-else>
                             <label class="feedback__label feedback__label--inline">
                                 Имя
-                                <input class="feedback__edit-name" type="text" required minlength="2" maxlength="50">
+                                <input class="feedback__edit-name" type="text" required minlength="2" maxlength="50" v-model.trim="editName">
                             </label>
                             <label class="feedback__label feedback__label--inline">
                                 Комментарий
-                                <textarea class="feedback__edit-text" required minlength="5" maxlength="300"></textarea>
+                                <textarea class="feedback__edit-text" required minlength="5" maxlength="300" v-model.trim="editComment"></textarea>
                             </label>
                         </div>
                         <div class="feedback__actions">
-                            <button type="button" class="feedback__action feedback__action--edit">Изменить</button>
-                            <button type="button" class="feedback__action feedback__action--save" hidden>Сохранить</button>
-                            <button type="button" class="feedback__action feedback__action--cancel" hidden>Отмена</button>
-                            <button type="button" class="feedback__action feedback__action--delete">Удалить</button>
+                            <button type="button" class="feedback__action feedback__action--edit" v-if="editId !== item.id" @click="startEdit(item)">Изменить</button>
+                            <button type="button" class="feedback__action feedback__action--save" v-if="editId === item.id" @click="saveEdit(item.id)">Сохранить</button>
+                            <button type="button" class="feedback__action feedback__action--cancel" v-if="editId === item.id" @click="cancelEdit">Отмена</button>
+                            <button type="button" class="feedback__action feedback__action--delete" @click="removeItem(item.id)">Удалить</button>
                         </div>
                     </li>
-                </template>
+                </ul>
             </section>
         </main>
-        <footer></footer>
+        <footer>
+            <div id="load-time-app"></div>
+        </footer>
     </body>
 </html>
