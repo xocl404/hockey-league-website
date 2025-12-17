@@ -7,8 +7,6 @@
         <meta name="description" content="О лиге и контакты">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
-        <script type="module" src="js/vue-common.js"></script>
-        <script type="module" src="js/vue-app.js"></script>
     </head>
     <body class="body">
         <header class="header">
@@ -35,7 +33,7 @@
                     </ul>
                 </div>
             </section>
-            <section id="feedback" class="feedback" v-scope>
+            <section id="feedback" class="feedback">
                 <h2 class="title">Обратная связь</h2>
                 <form class="feedback__form" @submit.prevent="addItem">
                     <label class="feedback__label">
@@ -78,5 +76,8 @@
         <footer>
             <div id="load-time-app"></div>
         </footer>
+        <script src="js/vue.global.js"></script>
+        <script src="js/vue-common.js"></script>
+        <script src="js/vue-app.js"></script>
     </body>
 </html>

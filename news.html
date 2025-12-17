@@ -7,8 +7,6 @@
         <meta name="description" content="Новости любительской хоккейной лиги">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="styles.css">
-        <script type="module" src="js/vue-common.js"></script>
-        <script type="module" src="js/vue-app.js"></script>
     </head>
     <body class="body">
         <header class="header">
@@ -70,7 +68,7 @@
                     </div>
                 </section>
             </div>
-            <section class="live-news" v-scope id="live-news-app">
+            <section class="live-news" id="live-news-app">
                 <div class="live-news__controls">
                     <button type="button" class="live-news__reload" @click="loadPosts" :disabled="loading">Обновить</button>
                     <span class="live-news__info" aria-live="polite">{{ info }}</span>
@@ -88,5 +86,8 @@
         <footer>
             <div id="load-time-app"></div>
         </footer>
+        <script src="js/vue.global.js"></script>
+        <script src="js/vue-common.js"></script>
+        <script src="js/vue-app.js"></script>
     </body>
 </html>
